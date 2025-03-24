@@ -12,7 +12,7 @@
 - [Contributor Guide](Contributor-Guide)
 - [Project Roadmap](Project-Roadmap)
 - [State Reports](State-Reports)
-  - [20250324](Project State Report ‐ 20250324)
+  - [20250324](Project-State-Report---20250324)
 
 ## Research & Exploration
 
