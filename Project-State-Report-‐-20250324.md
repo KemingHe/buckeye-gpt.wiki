@@ -1,4 +1,6 @@
-# Current Project State (March 24th, 2025)
+# Project State Report
+
+Last updated on March 24th 2025
 
 ## Technical Architecture
 
