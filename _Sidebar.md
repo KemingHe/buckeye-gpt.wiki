@@ -10,6 +10,7 @@
 ## Development
 
 - [Contributor Guide](Contributor-Guide)
+  - [Frontend Migration](Frontend-Migration-‐-Mantine-Component-Mapping)
 - [Project Roadmap](Project-Roadmap)
 - [State Reports](State-Reports)
   - [20250324](Project-State-Report-‐-20250324)
